@@ -1,0 +1,8 @@
+title,budget,runtime,release_date,genres,original_language,production_countries,director,actors,production_companies
+Example Big Action,200000000,140,2027-07-16,"Action, Adventure",en,United States of America,Christopher Nolan,,Warner Bros. Pictures
+Example Small Drama,500000,95,2027-02-05,Drama,tr,Turkey,,,
+Example Mid Comedy,20000000,105,2027-05-14,Comedy,en,United States of America,,,
+Example Missing Budget,,100,2027-01-01,Horror,en,,,,
+Supergirl,175000000,108,2026-26-06,"Action, Adventure, Science Fiction",English,,Craig Gillespie,Milly Alcock|Eve Ridley|Matthias Schoenaerts|Jason Momoa|David Krumholtz,
+Iron Lung,3000000,125,2026-01-30,"Horror, Mystery, Science Fiction",en,,Mark Fischbach,Mark Fischbach|Caroline Kaplan|Troy Baker|Elsie Lovelock|Elle LaMont,
+Avengers: Endgame,356000000,181,2019-04-25,"Adventure, Science Fiction, Action",en,,"Anthony Russo, Joe Russo",Robert Downey Jr.|Chris Evans|Mark Ruffalo|Chris Hemsworth|Scarlett Johansson,

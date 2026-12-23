@@ -1,0 +1,6 @@
+__pycache__/
+credits.csv
+movies_extra.csv
+movies_filtered.csv
+movies_metadata.csv
+TMDB_movie_dataset_v11.csv
